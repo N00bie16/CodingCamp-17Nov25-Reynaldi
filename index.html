@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reynaldi Portfolio</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <header>
+        <a href="#home"><img src="./img/alienLogo.svg" alt="Logo Alien"></a>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#our-profile">Our Profile</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#message-us">Message Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="home">
+        <div>
+            <h1>Hello! I'm Reynaldi</h1>
+            <p>a passionate developer specializing in web development.</p>
+        </div>
+    </section>
+    <section id="our-profile">
+        <h2>Projects</h2>
+        <ul>
+            <li>Project 1: Portfolio Website</li>
+            <li>Project 2: E-commerce Platform</li>
+            <li>Project 3: Blog Application</li>
+        </ul>
+    </section>
+    <section id="portfolio">
+        <h2>My Work</h2>
+        <div class="gallery">
+            <img src="./images/project1.png" alt="Project 1">
+            <img src="./images/project2.png" alt="Project 2">
+            <img src="./images/project3.png" alt="Project 3">
+        </div>
+    </section>
+    <section id="message-us">
+        <div>
+            <h2>Get in Touch</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                <br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                <br>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <br>
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2024 Reynaldi. All rights reserved.</p>
+    </footer>
+    <script src="./js/script.js"></script>
+</body>
+</html>
